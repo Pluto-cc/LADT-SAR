@@ -1,0 +1,14 @@
+﻿metric,value,percentage
+metrics/precision(B),0.812619,81.26%
+metrics/recall(B),0.844262,84.43%
+metrics/mAP50(B),0.869211,86.92%
+metrics/mAP75(B),0.468317,46.83%
+metrics/mAP90(B),0.013360,1.34%
+metrics/mAP50-95(B),0.478297,47.83%
+fitness,0.422405,42.24%
+Precision,0.812619,81.26%
+Recall,0.844262,84.43%
+mAP50,0.869211,86.92%
+mAP50:95,0.478297,47.83%
+mAP75,0.468317,46.83%
+F1,0.828138,82.81%
