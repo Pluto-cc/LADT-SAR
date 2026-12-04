@@ -220,12 +220,6 @@ python -m pip install -r requirements.txt
 For GPU execution, install the PyTorch build corresponding to the local CUDA
 runtime by following the official PyTorch installation instructions.
 
-## Availability Statement
-
-The complete training implementation, checkpoints, and full derived annotation
-set are not part of this public preview release. Availability of additional
-research materials is subject to institutional approval and the licenses of
-the underlying HRSID and SSDD datasets.
 
 ## Citation
 
