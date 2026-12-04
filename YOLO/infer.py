@@ -4,8 +4,8 @@ from pathlib import Path
 
 from ultralytics import YOLO
 
-weights = "/home/changqi/王长启/Code/ASOC1/YOLO/runs/obb/new_test/HRSID/110real+110ours/hrsid-110real+110ours-seed2026/weights/best.pt"
-data_yaml = "/home/changqi/王长启/Code/ASOC1/YOLO/ultralytics/cfg/datasets/HRSID.yaml"
+weights = ""
+data_yaml = ""
 
 model = YOLO(weights)
 
@@ -19,8 +19,8 @@ metrics = model.val(
     conf=0.001,         
     iou=0.80,
     plots=True,
-    project="/home/changqi/王长启/Code/ASOC1/YOLO/runs/obb/new_test/HRSID/110real+110ours",
-    name="hrsid-110real+110ours-seed2026"
+    project="",
+    name=""
 )
 
 print("\nDetection results:")
